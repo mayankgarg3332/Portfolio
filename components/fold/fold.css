@@ -1,0 +1,26 @@
+.fold-root {
+  --fold-accent: #4338ca;
+  --fold-accent-soft: rgba(67, 56, 202, 0.08);
+}
+
+.fold-bento-card {
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease;
+}
+
+.fold-bento-card:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 18px 40px -20px rgba(28, 25, 23, 0.2),
+    0 0 0 1px rgba(28, 25, 23, 0.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fold-bento-card {
+    transition: none;
+  }
+  .fold-bento-card:hover {
+    transform: none;
+  }
+}
